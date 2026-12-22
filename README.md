@@ -7,7 +7,7 @@
 
 An **offline-first 2D top-down stealth-action game for Android** built with pure **Kotlin + hardware-accelerated Canvas/SurfaceView** (zero third-party runtime dependencies, ~7.8 MB debug APK, 60 FPS portrait gameplay).
 
-> **Download APK:** Open [docs/index.html](docs/index.html) (or enable **GitHub Pages** → Branch `main`, Folder `/docs` to host your live download page at `https://seelamvikash.github.io/Shadowblade/`). **Caution:** Self-signed release APK — *try it at your own risk*.
+> **Download APK:** Open [APK](docs/downloads/ShadowBlade-v1.0.0.apk) (or enable **GitHub Pages** → Branch `main`, Folder `/docs` to host your live download page at `https://seelamvikash.github.io/Shadowblade/`). **Caution:** Self-signed release APK — *try it at your own risk*.
 
 Sneak through compact tactical warehouses and compounds, dodge sweeping flashlight cones, eliminate guards with silent close-range melee takedowns, defeat bosses every 6th level, collect loot, and unlock 20 playable characters across **200 deterministic levels** and **6 themed worlds**.
 
