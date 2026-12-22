@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "player_base": {
+    "hp": 100,
+    "speed": 260,
+    "knife_range": 90,
+    "magnet_range": 110,
+    "hit_invuln_s": 0.4,
+    "stab_dash_s": 0.15,
+    "stab_recovery_s": 0.25,
+    "revive_gems": 20
+  },
+  "upgrades": {
+    "max_hp":          { "name": "Max HP",          "max_level": 10, "step": 15, "base_cost": 400,  "growth": 1.48 },
+    "knife_range":     { "name": "Knife Range",     "max_level": 5,  "step": 10, "base_cost": 700,  "growth": 1.65 },
+    "magnet_range":    { "name": "Magnet Range",    "max_level": 5,  "step": 25, "base_cost": 500,  "growth": 1.55 },
+    "starting_shield": { "name": "Starting Shield", "max_level": 3,  "step": 20, "base_cost": 1200, "growth": 1.85 }
+  },
+  "daily_rewards": [
+    { "day": 1, "cash": 500,  "gems": 0,  "label": "$500" },
+    { "day": 2, "cash": 800,  "gems": 5,  "label": "$800 + 5G" },
+    { "day": 3, "cash": 1200, "gems": 10, "label": "$1.2K + 10G" },
+    { "day": 4, "cash": 1500, "gems": 15, "label": "$1.5K + 15G" },
+    { "day": 5, "cash": 2000, "gems": 20, "label": "$2K + 20G" },
+    { "day": 6, "cash": 3000, "gems": 25, "label": "$3K + 25G" },
+    { "day": 7, "cash": 5000, "gems": 50, "label": "$5K + 50G" }
+  ],
+  "daily_missions": [
+    { "id": "kills_15",   "title": "Eliminate 15 enemies",   "target": 15, "reward_cash": 900,  "reward_gems": 10 },
+    { "id": "levels_3",   "title": "Clear 3 levels",         "target": 3,  "reward_cash": 1100, "reward_gems": 12 },
+    { "id": "intel_2",    "title": "Collect 2 Intel files",  "target": 2,  "reward_cash": 800,  "reward_gems": 15 }
+  ],
+  "achievements": [
+    { "id": "first_kill",   "title": "First Blood",         "desc": "Eliminate your first enemy",       "type": "kills",  "target": 1,    "gems": 10 },
+    { "id": "kills_25",     "title": "Silent Blade",        "desc": "Eliminate 25 enemies",             "type": "kills",  "target": 25,   "gems": 15 },
+    { "id": "kills_100",    "title": "Shadow Reaper",       "desc": "Eliminate 100 enemies",            "type": "kills",  "target": 100,  "gems": 25 },
+    { "id": "kills_500",    "title": "Night Phantom",       "desc": "Eliminate 500 enemies",            "type": "kills",  "target": 500,  "gems": 50 },
+    { "id": "kills_1000",   "title": "Ghost Legend",        "desc": "Eliminate 1000 enemies",           "type": "kills",  "target": 1000, "gems": 100 },
+    { "id": "lvl_1",        "title": "Initiate",            "desc": "Complete Level 1",                 "type": "level",  "target": 1,    "gems": 10 },
+    { "id": "lvl_6",        "title": "Boss Hunter",         "desc": "Defeat your first Boss (L6)",      "type": "level",  "target": 6,    "gems": 15 },
+    { "id": "lvl_18",       "title": "Triple Threat",       "desc": "Clear Level 18",                   "type": "level",  "target": 18,   "gems": 20 },
+    { "id": "lvl_36",       "title": "Warlord Fallen",      "desc": "Conquer World 1 (L36)",            "type": "level",  "target": 36,   "gems": 50 },
+    { "id": "lvl_72",       "title": "Mech Breaker",        "desc": "Conquer World 2 (L72)",            "type": "level",  "target": 72,   "gems": 50 },
+    { "id": "lvl_108",      "title": "Mutant Slayer",       "desc": "Conquer World 3 (L108)",           "type": "level",  "target": 108,  "gems": 50 },
+    { "id": "lvl_144",      "title": "Rage Tamer",          "desc": "Conquer World 4 (L144)",           "type": "level",  "target": 144,  "gems": 60 },
+    { "id": "lvl_180",      "title": "Steel Crusher",       "desc": "Conquer World 5 (L180)",           "type": "level",  "target": 180,  "gems": 60 },
+    { "id": "lvl_200",      "title": "Omega Victor",        "desc": "Defeat Mech Master Omega (L200)",  "type": "level",  "target": 200,  "gems": 200 },
+    { "id": "chests_5",     "title": "Scavenger",           "desc": "Open 5 treasure chests",           "type": "chests", "target": 5,    "gems": 15 },
+    { "id": "chests_25",    "title": "Vault Raider",        "desc": "Open 25 treasure chests",          "type": "chests", "target": 25,   "gems": 30 },
+    { "id": "chests_75",    "title": "Fortune Seeker",      "desc": "Open 75 treasure chests",          "type": "chests", "target": 75,   "gems": 50 },
+    { "id": "intel_5",      "title": "Informant",           "desc": "Collect 5 Intel files",            "type": "intel",  "target": 5,    "gems": 15 },
+    { "id": "intel_25",     "title": "Spymaster",           "desc": "Collect 25 Intel files",           "type": "intel",  "target": 25,   "gems": 35 },
+    { "id": "stars_15",     "title": "Rising Star",         "desc": "Earn 15 total stars",              "type": "stars",  "target": 15,   "gems": 15 },
+    { "id": "stars_60",     "title": "Perfectionist",       "desc": "Earn 60 total stars",              "type": "stars",  "target": 60,   "gems": 30 },
+    { "id": "stars_150",    "title": "Elite Operative",     "desc": "Earn 150 total stars",             "type": "stars",  "target": 150,  "gems": 60 },
+    { "id": "skins_3",      "title": "Collector",           "desc": "Unlock 3 characters",              "type": "skins",  "target": 3,    "gems": 20 },
+    { "id": "skins_8",      "title": "Wardrobe Master",     "desc": "Unlock 8 characters",              "type": "skins",  "target": 8,    "gems": 40 },
+    { "id": "ghost_5",      "title": "Untouchable",         "desc": "Clear 5 levels taking 0 damage",   "type": "nodmg",  "target": 5,    "gems": 25 },
+    { "id": "bosses_10",    "title": "Headhunter",          "desc": "Defeat 10 bosses",                 "type": "bosses", "target": 10,   "gems": 40 }
+  ]
+}

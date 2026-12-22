@@ -1,0 +1,55 @@
+# Built application files
+*.apk
+*.ap_
+*.aab
+!docs/downloads/*.apk
+
+# Files for the ART/Dalvik VM
+*.dex
+
+# Java class files
+*.class
+
+# Generated files
+bin/
+gen/
+out/
+release/
+
+# Gradle & Kotlin caches
+.gradle/
+.kotlin/
+build/
+app/build/
+!gradle/wrapper/gradle-wrapper.jar
+!gradle/wrapper/gradle-wrapper.properties
+
+# Local configuration (SDK path, machine-specific)
+local.properties
+
+# Keystores & signing secrets (NEVER commit!)
+*.jks
+*.keystore
+keystore.properties
+
+# IDE files
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.cxx/
+captures/
+.externalNativeBuild/
+
+# Python / tools caches
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.tmp

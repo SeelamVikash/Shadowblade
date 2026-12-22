@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "random_unlock_cost": 5000,
+  "characters": [
+    { "id": "agent",      "name": "Agent",       "tab": "regular",   "sprite": "characters/agent",        "bonus_type": "standard", "bonus_pct": 0,  "price_cash": 0,     "price_gems": 0,   "skill": "none",         "featured": false, "aura": "#22c55e" },
+    { "id": "soldier",    "name": "Soldier",     "tab": "regular",   "sprite": "characters/soldier",      "bonus_type": "health",   "bonus_pct": 10, "price_cash": 2500,  "price_gems": 0,   "skill": "none",         "featured": false, "aura": "#4ade80" },
+    { "id": "police",     "name": "Police",      "tab": "regular",   "sprite": "characters/police",       "bonus_type": "speed",    "bonus_pct": 10, "price_cash": 2500,  "price_gems": 0,   "skill": "none",         "featured": false, "aura": "#38bdf8" },
+    { "id": "medic",      "name": "Medic",       "tab": "regular",   "sprite": "characters/medic",        "bonus_type": "health",   "bonus_pct": 20, "price_cash": 5000,  "price_gems": 0,   "skill": "none",         "featured": false, "aura": "#ef4444" },
+    { "id": "hacker_p",   "name": "Hacker",      "tab": "regular",   "sprite": "characters/hacker",       "bonus_type": "speed",    "bonus_pct": 20, "price_cash": 5000,  "price_gems": 0,   "skill": "none",         "featured": false, "aura": "#a855f7" },
+    { "id": "mercenary",  "name": "Mercenary",   "tab": "regular",   "sprite": "characters/mercenary",    "bonus_type": "health",   "bonus_pct": 30, "price_cash": 9000,  "price_gems": 0,   "skill": "none",         "featured": false, "aura": "#f59e0b" },
+    { "id": "scientist",  "name": "Scientist",   "tab": "regular",   "sprite": "characters/scientist",    "bonus_type": "speed",    "bonus_pct": 30, "price_cash": 9000,  "price_gems": 0,   "skill": "none",         "featured": false, "aura": "#10b981" },
+    { "id": "brawler",    "name": "Brawler",     "tab": "regular",   "sprite": "characters/brawler",      "bonus_type": "health",   "bonus_pct": 40, "price_cash": 14000, "price_gems": 0,   "skill": "none",         "featured": false, "aura": "#f97316" },
+    { "id": "sniper_p",   "name": "Ghillie",     "tab": "regular",   "sprite": "characters/sniper",       "bonus_type": "speed",    "bonus_pct": 40, "price_cash": 14000, "price_gems": 0,   "skill": "none",         "featured": false, "aura": "#84cc16" },
+    { "id": "desert_ops", "name": "Desert Ops",  "tab": "regular",   "sprite": "characters/skin_desert",  "bonus_type": "health",   "bonus_pct": 15, "price_cash": 4000,  "price_gems": 0,   "skill": "none",         "featured": false, "aura": "#eab308" },
+
+    { "id": "ninja",      "name": "Ninja Assassin", "tab": "premium","sprite": "characters/ninja",        "bonus_type": "speed",    "bonus_pct": 50, "price_cash": 0,     "price_gems": 180, "skill": "none",         "featured": true,  "aura": "#ef4444" },
+    { "id": "arctic",     "name": "Arctic Ghost","tab": "premium",   "sprite": "characters/skin_arctic",  "bonus_type": "speed",    "bonus_pct": 25, "price_cash": 18000, "price_gems": 90,  "skill": "none",         "featured": false, "aura": "#7dd3fc" },
+    { "id": "hazmat",     "name": "Hazmat",      "tab": "premium",   "sprite": "characters/skin_hazmat",  "bonus_type": "health",   "bonus_pct": 30, "price_cash": 20000, "price_gems": 100, "skill": "none",         "featured": false, "aura": "#facc15" },
+    { "id": "urban",      "name": "Urban Viper", "tab": "premium",   "sprite": "characters/skin_urban",   "bonus_type": "speed",    "bonus_pct": 30, "price_cash": 22000, "price_gems": 110, "skill": "none",         "featured": false, "aura": "#94a3b8" },
+    { "id": "jungle",     "name": "Jungle Fang", "tab": "premium",   "sprite": "characters/skin_jungle",  "bonus_type": "health",   "bonus_pct": 25, "price_cash": 18000, "price_gems": 90,  "skill": "none",         "featured": false, "aura": "#22c55e" },
+    { "id": "festival",   "name": "Neon Rebel",  "tab": "premium",   "sprite": "characters/skin_festival","bonus_type": "speed",    "bonus_pct": 35, "price_cash": 25000, "price_gems": 120, "skill": "none",         "featured": false, "aura": "#d946ef" },
+
+    { "id": "stealth_l",  "name": "Phantom",     "tab": "legendary", "sprite": "characters/skin_stealth", "bonus_type": "speed",    "bonus_pct": 35, "price_cash": 0,     "price_gems": 260, "skill": "shadow_cloak", "featured": false, "aura": "#c084fc" },
+    { "id": "cyber_l",    "name": "Cyber Blade", "tab": "legendary", "sprite": "characters/skin_cyber",   "bonus_type": "speed",    "bonus_pct": 30, "price_cash": 0,     "price_gems": 280, "skill": "double_stab",  "featured": false, "aura": "#22d3ee" },
+    { "id": "drone_l",    "name": "Vanguard",    "tab": "legendary", "sprite": "characters/ally_drone",   "bonus_type": "health",   "bonus_pct": 40, "price_cash": 0,     "price_gems": 250, "skill": "dodge_roll",   "featured": false, "aura": "#fbbf24" },
+    { "id": "commando_l", "name": "Smoke Master","tab": "legendary", "sprite": "characters/ally_commando","bonus_type": "health",   "bonus_pct": 35, "price_cash": 0,     "price_gems": 300, "skill": "smoke_bomb",   "featured": false, "aura": "#34d399" }
+  ]
+}

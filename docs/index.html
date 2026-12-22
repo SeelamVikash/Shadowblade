@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shadow Blade — Android APK Download</title>
+  <style>
+    :root {
+      --bg: #0b1120;
+      --panel: #141d35;
+      --panel-2: #1e293b;
+      --border: #334155;
+      --green: #22c55e;
+      --green-dark: #15803d;
+      --gold: #facc15;
+      --amber: #f59e0b;
+      --red: #ef4444;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: radial-gradient(circle at top, #172554 0%, var(--bg) 52%);
+      color: var(--text);
+      line-height: 1.55;
+      min-height: 100vh;
+    }
+    .wrap {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 36px 20px 64px;
+    }
+    .hero {
+      text-align: center;
+      padding: 28px 20px 24px;
+      background: linear-gradient(180deg, rgba(30, 41, 59, 0.88), rgba(15, 23, 42, 0.92));
+      border: 2px solid var(--border);
+      border-radius: 22px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+    }
+    .badge-row {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .pill {
+      font-size: 12px;
+      font-weight: 700;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: #0f172a;
+      border: 1px solid #475569;
+      color: #cbd5e1;
+    }
+    .pill.gold { border-color: var(--amber); color: var(--gold); }
+    .pill.green { border-color: var(--green); color: #86efac; }
+    h1 {
+      font-size: clamp(2rem, 5vw, 3rem);
+      letter-spacing: 1.5px;
+      color: var(--gold);
+      text-shadow: 0 4px 16px rgba(0, 0, 0, 0.6);
+      margin-bottom: 8px;
+    }
+    .subtitle {
+      color: var(--muted);
+      font-size: 1.05rem;
+      max-width: 640px;
+      margin: 0 auto 24px;
+    }
+
+    /* Prominent Caution Box */
+    .caution {
+      max-width: 720px;
+      margin: 0 auto 24px;
+      text-align: left;
+      background: linear-gradient(180deg, rgba(127, 29, 29, 0.45), rgba(69, 10, 10, 0.65));
+      border: 2px solid var(--red);
+      border-radius: 16px;
+      padding: 16px 20px;
+    }
+    .caution-title {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 800;
+      font-size: 1rem;
+      color: #fca5a5;
+      margin-bottom: 6px;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+    }
+    .caution p {
+      font-size: 0.93rem;
+      color: #fee2e2;
+    }
+
+    .dl-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 1.15rem;
+      color: #ffffff;
+      background: linear-gradient(180deg, #4ade80, #16a34a);
+      border: 3px solid #14532d;
+      border-radius: 16px;
+      padding: 15px 34px;
+      box-shadow: 0 10px 26px rgba(34, 197, 94, 0.32);
+      transition: transform 0.14s ease, filter 0.14s ease;
+    }
+    .dl-btn:hover { transform: translateY(-2px); filter: brightness(1.06); }
+    .dl-btn:active { transform: translateY(0); }
+
+    .meta {
+      margin-top: 14px;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+    .sha {
+      margin-top: 8px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.76rem;
+      color: #94a3b8;
+      word-break: break-all;
+      background: rgba(15, 23, 42, 0.75);
+      border: 1px solid #334155;
+      border-radius: 10px;
+      padding: 6px 12px;
+      display: inline-block;
+      max-width: 100%;
+    }
+
+    h2 {
+      font-size: 1.35rem;
+      color: var(--gold);
+      margin: 34px 0 14px;
+      letter-spacing: 0.4px;
+    }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 14px;
+    }
+    .shot {
+      background: var(--panel);
+      border: 2px solid var(--border);
+      border-radius: 16px;
+      padding: 8px;
+      text-align: center;
+    }
+    .shot img {
+      width: 100%;
+      height: auto;
+      border-radius: 10px;
+      display: block;
+    }
+    .shot span {
+      display: block;
+      margin-top: 8px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: #cbd5e1;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: var(--panel);
+      border: 2px solid var(--border);
+      border-radius: 16px;
+      padding: 18px 20px;
+    }
+    .card h3 {
+      font-size: 1.05rem;
+      color: #38bdf8;
+      margin-bottom: 10px;
+    }
+    .card ul, .card ol {
+      padding-left: 20px;
+      color: #cbd5e1;
+      font-size: 0.92rem;
+    }
+    .card li { margin-bottom: 6px; }
+
+    footer {
+      margin-top: 42px;
+      text-align: center;
+      font-size: 0.84rem;
+      color: #64748b;
+    }
+    footer a { color: #38bdf8; text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <section class="hero">
+      <div class="badge-row">
+        <span class="pill gold">v1.0.0</span>
+        <span class="pill green">Offline-First</span>
+        <span class="pill">Android 8.0+ (API 26+)</span>
+        <span class="pill">200 Levels • 6 Worlds</span>
+      </div>
+
+      <h1>SHADOW BLADE</h1>
+      <p class="subtitle">
+        2D top-down stealth-action game for Android smartphones. Dodge sweeping flashlight cones,
+        eliminate guards with silent melee takedowns, defeat bosses every 6th level, and unlock 20 characters.
+      </p>
+
+      <div class="caution" role="alert">
+        <div class="caution-title">⚠ Caution — Try It at Your Own Risk</div>
+        <p>
+          This APK is an independent, self-signed debug build distributed outside the Google Play Store.
+          Installing APK files from unknown sources is done <strong>strictly at your own risk</strong>.
+          This software is provided <strong>"AS IS"</strong> under the MIT License without warranty of any kind.
+          Verify the SHA-256 checksum below before installing, or inspect and build the APK yourself from the open source repository.
+        </p>
+      </div>
+
+      <a class="dl-btn" href="downloads/ShadowBlade-v1.0.0.apk" download="ShadowBlade-v1.0.0.apk">
+        ⬇ Download Android APK (7.84 MB)
+      </a>
+
+      <div class="meta">
+        File: <code>ShadowBlade-v1.0.0.apk</code> &bull; Portrait Mode &bull; No Internet Required
+      </div>
+      <div class="sha">
+        SHA-256: 2CD102AFBB13D3633FCF3DF541141DBD179A03A590250FEAD593BBF1D06E73A2
+      </div>
+    </section>
+
+    <h2>Screenshots</h2>
+    <div class="gallery">
+      <div class="shot">
+        <img src="screenshots/menu.png" alt="Shadow Blade Main Menu" loading="lazy" />
+        <span>Main Menu</span>
+      </div>
+      <div class="shot">
+        <img src="screenshots/gameplay.png" alt="Shadow Blade Gameplay" loading="lazy" />
+        <span>Stealth Gameplay</span>
+      </div>
+      <div class="shot">
+        <img src="screenshots/world_map.png" alt="200-Level World Map" loading="lazy" />
+        <span>200-Level World Map</span>
+      </div>
+      <div class="shot">
+        <img src="screenshots/shop.png" alt="Armory & Character Shop" loading="lazy" />
+        <span>Armory &amp; Shop</span>
+      </div>
+      <div class="shot">
+        <img src="screenshots/missions.png" alt="Daily Rewards & Achievements" loading="lazy" />
+        <span>Rewards &amp; Missions</span>
+      </div>
+    </div>
+
+    <h2>How to Install on Android</h2>
+    <div class="grid-2">
+      <div class="card">
+        <h3>Installation Steps</h3>
+        <ol>
+          <li>Tap <strong>Download Android APK</strong> above on your Android smartphone.</li>
+          <li>Open the downloaded <code>ShadowBlade-v1.0.0.apk</code> from your notifications or Files app.</li>
+          <li>If prompted, allow <strong>Install unknown apps</strong> for your browser/file manager.</li>
+          <li>Tap <strong>Install</strong> and launch <strong>Shadow Blade</strong>.</li>
+        </ol>
+      </div>
+      <div class="card">
+        <h3>Game Highlights</h3>
+        <ul>
+          <li><strong>200 Levels &amp; 6 Worlds</strong> with boss fights every 6th level + Final Boss at Level 200.</li>
+          <li><strong>6–15 Enemies</strong> ramping up as you get closer to each boss.</li>
+          <li><strong>One-Thumb Controls:</strong> floating joystick + close-range auto-stab + grenades &amp; skills.</li>
+          <li><strong>Zero Tracking:</strong> 100% offline-first; progress saves locally on your device.</li>
+        </ul>
+      </div>
+    </div>
+
+    <footer>
+      <p>
+        Shadow Blade &bull; Open Source under the MIT License &bull;
+        Try it at your own risk.
+      </p>
+    </footer>
+  </div>
+</body>
+</html>

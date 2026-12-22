@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "drop_chances": {
+    "health_orb": 0.08,
+    "speed_orb":  0.04,
+    "shield_orb": 0.03,
+    "damage_orb": 0.03,
+    "first_aid":  0.02
+  },
+  "pickups": {
+    "first_aid":  { "heal": 40 },
+    "health_orb": { "heal": 15 },
+    "speed_orb":  { "speed_mult": 1.25, "duration_s": 8.0 },
+    "shield_orb": { "shield": 40, "duration_s": 10.0 },
+    "damage_orb": { "one_hit": true, "duration_s": 10.0 }
+  },
+  "chests": {
+    "wooden":   { "name": "Wooden Crate",   "sprite": "props/crate_wooden",   "cash_min": 80,   "cash_max": 160,  "gems_min": 0,  "gems_max": 2 },
+    "metal":    { "name": "Metal Crate",    "sprite": "props/crate_metal",    "cash_min": 140,  "cash_max": 260,  "gems_min": 1,  "gems_max": 3 },
+    "supply":   { "name": "Supply Crate",   "sprite": "props/crate_supply",   "cash_min": 200,  "cash_max": 360,  "gems_min": 2,  "gems_max": 5 },
+    "treasure": { "name": "Treasure Chest", "sprite": "props/chest_treasure", "cash_min": 320,  "cash_max": 580,  "gems_min": 4,  "gems_max": 8 },
+    "rare":     { "name": "Rare Chest",     "sprite": "props/chest_rare",     "cash_min": 550,  "cash_max": 950,  "gems_min": 8,  "gems_max": 15 },
+    "epic":     { "name": "Epic Chest",     "sprite": "props/chest_epic",     "cash_min": 900,  "cash_max": 1600, "gems_min": 15, "gems_max": 30 }
+  }
+}

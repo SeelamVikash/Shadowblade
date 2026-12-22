@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "total_levels": 200,
+  "boss_interval": 6,
+  "final_boss_level": 200,
+  "worlds": [
+    { "id": 1, "name": "Warehouse",       "min_level": 1,   "max_level": 36,  "tileset": "warehouse",  "card": "worlds/warehouse",  "floor_tile": "tiles/concrete",  "alt_tile": "tiles/cracked", "wall_color": "#4b5563", "accent": "#f59e0b" },
+    { "id": 2, "name": "Industrial Base", "min_level": 37,  "max_level": 72,  "tileset": "industrial", "card": "worlds/industrial", "floor_tile": "tiles/diamond",   "alt_tile": "tiles/grate",   "wall_color": "#374151", "accent": "#38bdf8" },
+    { "id": 3, "name": "City Street",     "min_level": 73,  "max_level": 108, "tileset": "city",       "card": "worlds/city",       "floor_tile": "tiles/asphalt",   "alt_tile": "tiles/concrete","wall_color": "#475569", "accent": "#f43f5e" },
+    { "id": 4, "name": "Park / Compound", "min_level": 109, "max_level": 144, "tileset": "park",       "card": "worlds/park",       "floor_tile": "tiles/grass",     "alt_tile": "tiles/brick",   "wall_color": "#3f6212", "accent": "#4ade80" },
+    { "id": 5, "name": "Jungle Ruins",    "min_level": 145, "max_level": 180, "tileset": "jungle",     "card": "worlds/jungle",     "floor_tile": "tiles/dirt",      "alt_tile": "tiles/grass",   "wall_color": "#44403c", "accent": "#a3e635" },
+    { "id": 6, "name": "Desert Outpost",  "min_level": 181, "max_level": 200, "tileset": "desert",     "card": "worlds/desert",     "floor_tile": "tiles/sand",      "alt_tile": "tiles/dirt",    "wall_color": "#78350f", "accent": "#fb923c" }
+  ],
+  "formulas": {
+    "base_enemies": 3,
+    "enemy_divisor": 8,
+    "min_enemies": 3,
+    "max_enemies": 20,
+    "fire_rate_per_lvl": 0.004,
+    "fire_rate_cap": 1.6,
+    "speed_per_lvl": 0.002,
+    "speed_cap": 1.3,
+    "vision_per_lvl": 0.003,
+    "vision_cap": 1.4,
+    "breather_enemy_mult": 0.8
+  },
+  "tutorial_tips": {
+    "1":  "Drag anywhere on the lower screen to move. Approach enemies to auto-stab!",
+    "2":  "Sneak behind guards for a silent instant kill!",
+    "3":  "Stay outside white vision cones. Bushes hide you from sight!",
+    "4":  "Collect the Key or tap a Switch to open locked Iron Doors!",
+    "5":  "Pick up glowing Orbs & First Aid kits to boost HP, Speed & Damage!",
+    "6":  "BOSS ALERT! Defeat the Mini-Boss and its escorts!",
+    "7":  "Glass Doors let guards see you — push against one to shatter it!",
+    "8":  "Sliding Doors open automatically and make a faint noise.",
+    "9":  "Stand beside Treasure Chests for 1s to open bonus Cash & Gems!",
+    "10": "Scout Dogs bark on sight and alert nearby guards!"
+  }
+}

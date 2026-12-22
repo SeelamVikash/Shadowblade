@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "miniboss_tiers": [
+    { "min_level": 6,   "max_level": 60,  "pool": ["heavy", "riot", "flamer"] },
+    { "min_level": 66,  "max_level": 120, "pool": ["commando", "assassin", "juggernaut"] },
+    { "min_level": 126, "max_level": 198, "pool": ["tech_guard", "sniper_elite", "juggernaut"] }
+  ],
+  "world_bosses": {
+    "36":  { "id": "warlord",            "name": "THE WARLORD",           "sprite": "bosses/warlord",     "hp": 14, "speed": 105, "damage": 20, "phases": 3, "enraged": false, "gems": 50, "desc": "Rifle bursts, summons Raiders & tosses grenades." },
+    "72":  { "id": "mech_master",        "name": "MECH MASTER",           "sprite": "bosses/mech_master", "hp": 16, "speed": 90,  "damage": 24, "phases": 3, "enraged": false, "gems": 50, "desc": "Armored front — strike the glowing red core on its back!" },
+    "108": { "id": "mutant",             "name": "MUTANT ALPHA",          "sprite": "bosses/mutant",      "hp": 18, "speed": 145, "damage": 26, "phases": 3, "enraged": false, "gems": 50, "desc": "Fast lunges, toxic pools & regenerates if left alone!" },
+    "144": { "id": "warlord_enraged",    "name": "WARLORD – ENRAGED",     "sprite": "bosses/warlord",     "hp": 26, "speed": 152, "damage": 28, "phases": 3, "enraged": true,  "gems": 50, "desc": "Enraged! Rapid bursts, extra grenades & Raiders." },
+    "180": { "id": "mech_master_enraged","name": "MECH MASTER – ENRAGED", "sprite": "bosses/mech_master", "hp": 30, "speed": 135, "damage": 30, "phases": 3, "enraged": true,  "gems": 50, "desc": "Enraged! Heavy missile barrages & shock charges." },
+    "200": { "id": "mech_master_omega",  "name": "MECH MASTER OMEGA",     "sprite": "bosses/mech_master", "hp": 36, "speed": 148, "damage": 32, "phases": 3, "enraged": true,  "gems": 100,"desc": "FINAL BOSS — Combines Warlord, Mech & Mutant attacks!" }
+  }
+}

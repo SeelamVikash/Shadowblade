@@ -1,0 +1,23 @@
+{
+  "app_name": "SHADOW BLADE",
+  "play": "PLAY",
+  "shop": "SHOP",
+  "missions": "MISSIONS",
+  "settings": "SETTINGS",
+  "levels": "LEVELS",
+  "resume": "RESUME",
+  "restart": "RESTART",
+  "home": "HOME",
+  "next": "NEXT LEVEL",
+  "replay": "REPLAY",
+  "retry": "RETRY",
+  "revive_ad": "REVIVE (AD)",
+  "revive_gems": "REVIVE (20G)",
+  "double_cash": "2x CASH (AD)",
+  "unlock_random": "RANDOM $5,000",
+  "victory": "SECTOR CLEARED!",
+  "defeat": "MISSION FAILED",
+  "paused": "PAUSED",
+  "boss_warning": "BOSS INCOMING!",
+  "privacy": "Offline-first game. No personal data is collected or transmitted."
+}
