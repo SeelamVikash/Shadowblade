@@ -1,0 +1,35 @@
+name: Release APK
+
+on:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish-release:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Publish GitHub Release with APK
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ github.ref_name == 'main' && 'v1.0.0' || github.ref_name }}
+          name: Shadow Blade ${{ github.ref_name == 'main' && 'v1.0.0' || github.ref_name }}
+          body: |
+            ## Shadow Blade — Android Release APK
+
+            - **File:** `ShadowBlade-v1.0.0.apk` (7.39 MB, signed APK Signature Scheme v2)
+            - **SHA-256:** `95B00C5536FA65A6AC1E8127D8455C9DD99136E23ED7517AA44E4E65BE6CE246`
+            - **Requirements:** Android 8.0+ (API 26+), Portrait mode, 100% Offline-First
+
+            > **Caution — Try It at Your Own Risk:** This APK is a self-signed build distributed outside the Google Play Store. Installing APKs from unknown sources is done strictly at your own risk. Provided "AS IS" under the MIT License without warranty of any kind.
+          files: docs/downloads/ShadowBlade-v1.0.0.apk
+          draft: false
+          prerelease: false
